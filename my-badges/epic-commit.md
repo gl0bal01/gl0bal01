@@ -215,6 +215,9 @@ Commits:
 - <a href="https://github.com/gl0bal01/discord-ai-assistant/commit/c9e653b21b8c6b4c4db53ee099ab6d56baa01381">c9e653b</a>
 - <a href="https://github.com/gl0bal01/bookmarklets/commit/29d18e9886eb1dedb73bbe968e210003ceb53600">29d18e9</a>
 - <a href="https://github.com/gl0bal01/bookmarklets/commit/adb8fa27ea24d28617fb4c25979b4cd57d8757cb">adb8fa2</a>
+- <a href="https://github.com/gl0bal01/gl0bal01.github.io/commit/6cfe0a7a5476168c541456380b8c6b785909b429">6cfe0a7</a>
+- <a href="https://github.com/gl0bal01/gl0bal01.github.io/commit/94b68b2fcb87f29d324fc2ef76fdb1da92da3aca">94b68b2</a>
+- <a href="https://github.com/gl0bal01/gl0bal01.github.io/commit/20e3bd0fa0ba772596f3a7f73f6905ace09c9c12">20e3bd0</a>
 - <a href="https://github.com/gl0bal01/gl0bal01.github.io/commit/f999c7d37c5ccc3c64757ce4f81a7e261bb2db8d">f999c7d</a>
 - <a href="https://github.com/gl0bal01/gl0bal01.github.io/commit/79175af9522d3ed279070354fd2dc7caf81fa6f9">79175af</a>
 - <a href="https://github.com/gl0bal01/gl0bal01.github.io/commit/13f2e76cf8e824f14c9c9d531a63927a7c5e3199">13f2e76</a>
