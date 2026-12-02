@@ -4,11 +4,11 @@
 
 My favorite commit message words are:
 
-1. add (used 516 times)
+1. add (used 517 times)
 2. so (used 426 times)
 3. no (used 303 times)
-4. every (used 227 times)
-5. fix (used 195 times)
+4. every (used 229 times)
+5. new (used 196 times)
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>
