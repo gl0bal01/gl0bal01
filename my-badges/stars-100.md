@@ -5,11 +5,11 @@
 Repos:
 
 * <a href="https://github.com/gl0bal01/malware-analysis-claude-skills">gl0bal01/malware-analysis-claude-skills: ★56</a>
-* <a href="https://github.com/gl0bal01/bookmarklets">gl0bal01/bookmarklets: ★9</a>
+* <a href="https://github.com/gl0bal01/bookmarklets">gl0bal01/bookmarklets: ★10</a>
 * <a href="https://github.com/gl0bal01/llm-1minai">gl0bal01/llm-1minai: ★8</a>
+* <a href="https://github.com/gl0bal01/chainmap">gl0bal01/chainmap: ★7</a>
+* <a href="https://github.com/gl0bal01/discord-osint-assistant">gl0bal01/discord-osint-assistant: ★6</a>
 * <a href="https://github.com/gl0bal01/dorkhound">gl0bal01/dorkhound: ★6</a>
-* <a href="https://github.com/gl0bal01/chainmap">gl0bal01/chainmap: ★6</a>
-* <a href="https://github.com/gl0bal01/discord-osint-assistant">gl0bal01/discord-osint-assistant: ★5</a>
 * <a href="https://github.com/gl0bal01/pwndocker-reverse">gl0bal01/pwndocker-reverse: ★5</a>
 * <a href="https://github.com/gl0bal01/gl0bal01">gl0bal01/gl0bal01: ★3</a>
 * <a href="https://github.com/gl0bal01/dyad-ai-app-builder">gl0bal01/dyad-ai-app-builder: ★2</a>
