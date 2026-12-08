@@ -4,8 +4,8 @@
 
 Repos:
 
-* <a href="https://github.com/gl0bal01/malware-analysis-claude-skills">gl0bal01/malware-analysis-claude-skills: ★56</a>
-* <a href="https://github.com/gl0bal01/bookmarklets">gl0bal01/bookmarklets: ★11</a>
+* <a href="https://github.com/gl0bal01/malware-analysis-claude-skills">gl0bal01/malware-analysis-claude-skills: ★57</a>
+* <a href="https://github.com/gl0bal01/bookmarklets">gl0bal01/bookmarklets: ★12</a>
 * <a href="https://github.com/gl0bal01/llm-1minai">gl0bal01/llm-1minai: ★8</a>
 * <a href="https://github.com/gl0bal01/chainmap">gl0bal01/chainmap: ★7</a>
 * <a href="https://github.com/gl0bal01/discord-osint-assistant">gl0bal01/discord-osint-assistant: ★6</a>
