@@ -29,7 +29,6 @@ jobs:
           python3 -c "
           import urllib.request
           import json
-          from datetime import datetime
           import os
 
           OWNERS = ['gl0bal01']  # Add multiple: ['user1', 'user2', 'org1']
@@ -37,9 +36,11 @@ jobs:
           # Repositories to skip
           SKIP_REPOS = {
               'gl0bal01.github.io',
+              'pai-anywhere',
+              'pai-hermes',
           }
 
-          MAX_RELEASES = 5 # Number of releases to show in README
+          MAX_RELEASES = 5
 
           def fetch_graphql(query, token):
               '''Execute GraphQL query against GitHub API'''
@@ -84,7 +85,6 @@ jobs:
                           tagName
                           publishedAt
                           url
-                          description
                         }}
                       }}
                     }}
@@ -107,8 +107,7 @@ jobs:
                       result = fetch_graphql(query, token)
 
                       if 'errors' in result:
-                          print(f'GraphQL Error: {result[\"errors\"]}')
-                          break
+                          raise SystemExit(f'GraphQL Error: {result[\"errors\"]}')
 
                       search_data = result['data']['search']
                       repos = search_data['nodes']
@@ -125,6 +124,8 @@ jobs:
                               continue
 
                           release = repo['releases']['nodes'][0]
+                          if not release['publishedAt']:
+                              continue
 
                           # Clean release name (remove repo name if present)
                           release_name = release['name'] or release['tagName']
@@ -169,7 +170,7 @@ jobs:
           release_items = []
           for release in releases[:MAX_RELEASES]:
               entry = (
-                  f\"- [{release['repo']} {release['release']}]({release['url']}) - \"
+                  f\"- [{release['repo']} {release['tag']}]({release['url']}) — \"
                   f\"{release['published_day']}\"
               )
               release_items.append(entry)
@@ -178,13 +179,12 @@ jobs:
 
           # Build releases section for README
           with open('releases_content.txt', 'w') as f:
-              f.write('## Latest Releases\n\n')
               if releases_md:
                   f.write(releases_md)
               else:
                   f.write('No releases yet.')
               if len(releases) > MAX_RELEASES:
-                  f.write(f'\n\n*Showing {MAX_RELEASES} of {len(releases)} releases* • [View More →](RELEASES.md)\n')
+                  f.write(f'\n\n[Latest releases from all {len(releases)} projects →](RELEASES.md)\n')
               else:
                   f.write(f'\n\n*Showing all {len(releases)} releases*\n')
 
@@ -193,16 +193,15 @@ jobs:
               readme_content = f.read()
 
           marker_start = readme_content.find('<!-- releases start -->')
-          marker_end = readme_content.find('<!-- releases end -->') + len('<!-- releases end -->')
+          marker_end = readme_content.find('<!-- releases end -->')
+          if marker_start < 0 or marker_end <= marker_start:
+              raise SystemExit('Invalid releases markers in README.md')
+          marker_end += len('<!-- releases end -->')
           # The replacement re-emits the marker with its own newline, so consume
           # the existing one here. Without this the file grew by one blank line
           # on every run.
           if readme_content[marker_end:marker_end + 1] == '\n':
               marker_end += 1
-
-          if marker_start == -1:
-              print('Warning: Could not find release markers in README.md')
-              exit(1)
 
           with open('releases_content.txt', 'r') as f:
               releases_section = f.read()
@@ -220,8 +219,8 @@ jobs:
 
           # Generate full RELEASES.md file
           with open('RELEASES.md', 'w') as f:
-              f.write('# All Releases\\n\\n')
-              f.write(f'Total releases: {len(releases)}\\n\\n')
+              f.write('# Latest release by project\\n\\n')
+              f.write(f'Projects: {len(releases)}\\n\\n')
               f.write('---\\n\\n')
 
               for release in releases:

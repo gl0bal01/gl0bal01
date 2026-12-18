@@ -4,12 +4,12 @@
 
 Commits:
 
-- <a href="https://github.com/gl0bal01/chainmap/commit/7705d6392c6e6523fa822b928c683320f7479de4">7705d63</a>
-- <a href="https://github.com/gl0bal01/chainmap/commit/6542bcf041e004af8d2cb1b3ee60d2f95e37af66">6542bcf</a>
-- <a href="https://github.com/gl0bal01/chainmap/commit/fe6273f996ea8bd5d26293a958161970c19f138a">fe6273f</a>
-- <a href="https://github.com/gl0bal01/chainmap/commit/565add63b76cc4729b716fc72ed8d6116a4bc58c">565add6</a>
-- <a href="https://github.com/gl0bal01/chainmap/commit/fcfcaec05b7803633024ed9c1aab78c65114706a">fcfcaec</a>
-- <a href="https://github.com/gl0bal01/chainmap/commit/a18df70359afb642d6e073af6ff46375eee4a41b">a18df70</a>
+- <a href="https://github.com/gl0bal01/chainmap/commit/28f51e9201db2ac57c70dff92d316b12e33803a6">28f51e9</a>
+- <a href="https://github.com/gl0bal01/chainmap/commit/d986612bf5f7bf4f2fd68f89e30d669cc1bd47a3">d986612</a>
+- <a href="https://github.com/gl0bal01/chainmap/commit/5b1bc9413a86a4fee991999ca0e039ac78079ac3">5b1bc94</a>
+- <a href="https://github.com/gl0bal01/chainmap/commit/bf8aacf09e087c7f7726335cd63f567b347caac8">bf8aacf</a>
+- <a href="https://github.com/gl0bal01/chainmap/commit/c137a182c828607528fd703af2c7a7745fa333aa">c137a18</a>
+- <a href="https://github.com/gl0bal01/chainmap/commit/ff96c8d923d7f14818148cc4e3594c184252fed5">ff96c8d</a>
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>

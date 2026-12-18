@@ -34,15 +34,12 @@ jobs:
           with urllib.request.urlopen('https://gl0bal01.com/blog/rss.xml') as response:
               rss_content = response.read().decode('utf-8')
 
-          # Extract up to 5 items from RSS feed
           rss_items = re.findall(r'<item>(.*?)</item>', rss_content, re.DOTALL)[:5]
 
-          # Parse each blog post
           blog_posts = []
           for item_xml in rss_items:
               title_match = re.search(r'<title>(.*?)</title>', item_xml)
               link_match = re.search(r'<link>(.*?)</link>', item_xml)
-              desc_match = re.search(r'<description>(.*?)</description>', item_xml)
 
               if title_match and link_match:
                   # Strip CDATA wrappers and clean content
@@ -51,23 +48,26 @@ jobs:
 
                   post_link = link_match.group(1).strip()
 
-                  post_desc = re.sub(r'<!\[CDATA\[(.*?)\]\]>', r'\1', desc_match.group(1) if desc_match else '')
-                  post_desc = html.unescape(re.sub(r'<[^>]+>', '', post_desc))[:200].strip()
+                  blog_posts.append(f'- [{post_title}]({post_link})')
 
-                  blog_posts.append(f'- **[{post_title}]({post_link})** - {post_desc}...')
+          if not blog_posts:
+              raise SystemExit('No articles found in the RSS feed')
 
           # Build blog section content
           with open('blog_content.txt', 'w') as content_file:
-              content_file.write('## Latest Blog Posts\n\n')
+              content_file.write('## Latest writing\n\n')
               content_file.write('\n'.join(blog_posts))
-              content_file.write('\n\n[**View More →**](https://gl0bal01.com/blog/)\n')
+              content_file.write('\n\n[All articles →](https://gl0bal01.com/blog/)\n')
 
           # Update README.md between markers
           with open('README.md', 'r') as readme_file:
               readme_content = readme_file.read()
 
           marker_start = readme_content.find('<!-- blog-post start -->')
-          marker_end = readme_content.find('<!-- blog-post end -->') + len('<!-- blog-post end -->')
+          marker_end = readme_content.find('<!-- blog-post end -->')
+          if marker_start < 0 or marker_end <= marker_start:
+              raise SystemExit('Invalid blog-post markers in README.md')
+          marker_end += len('<!-- blog-post end -->')
           # The replacement re-emits the marker with its own newline, so consume
           # the existing one here. Without this the file grew by one blank line
           # on every run.

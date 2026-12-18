@@ -1,6 +1,138 @@
-# All Releases
+# Latest release by project
 
-Total releases: 26
+Projects: 24
+
+---
+
+### [bookmarklets v2.3.0 — Email OSINT Hub, EXIF Checker, Social Follower, Timestamp Revealer, User ID Extractor](https://github.com/gl0bal01/bookmarklets/releases/tag/v2.3.0)
+
+JavaScript bookmarklets for OSINT, security research, and CTF — no install, no tracking, runs locally
+
+- **Tag:** v2.3.0
+- **Published:** 2026-12-18
+- **Repository:** [bookmarklets](https://github.com/gl0bal01/bookmarklets)
+- **Total releases in repo:** 6
+
+---
+
+### [chainmap v1.7.0](https://github.com/gl0bal01/chainmap/releases/tag/v1.7.0)
+
+Client-side EVM fund-flow graph explorer for OSINT investigation and blockchain education. Buildless, no backend, no telemetry.
+
+- **Tag:** v1.7.0
+- **Published:** 2026-11-17
+- **Repository:** [chainmap](https://github.com/gl0bal01/chainmap)
+- **Total releases in repo:** 9
+
+---
+
+### [terminal-layouts v0.2.0](https://github.com/gl0bal01/terminal-layouts/releases/tag/v0.2.0)
+
+Eight ready-made terminal workspaces (dev, AI agents, Docker, pentest, OSINT, malware analysis, CTF). One YAML manifest opens each in tmux, Zellij or Herdr.
+
+- **Tag:** v0.2.0
+- **Published:** 2026-11-10
+- **Repository:** [terminal-layouts](https://github.com/gl0bal01/terminal-layouts)
+- **Total releases in repo:** 2
+
+---
+
+### [intel-codex Intel Codex - v2.1.0](https://github.com/gl0bal01/intel-codex/releases/tag/v2.1.0)
+
+Open-source field manual for OSINT, DFIR and cybersecurity investigations. Operational SOPs, browsable online or clonable as an Obsidian vault.
+
+- **Tag:** v2.1.0
+- **Published:** 2026-11-08
+- **Repository:** [intel-codex](https://github.com/gl0bal01/intel-codex)
+- **Total releases in repo:** 3
+
+---
+
+### [llm-1minai v0.5.0 — 30 curated frontier models](https://github.com/gl0bal01/llm-1minai/releases/tag/v0.5.0)
+
+LLM plugin providing access to AI models through 1min.ai API with web search, mixed context, and persistent options
+
+- **Tag:** v0.5.0
+- **Published:** 2026-11-02
+- **Repository:** [llm-1minai](https://github.com/gl0bal01/llm-1minai)
+- **Total releases in repo:** 4
+
+---
+
+### [discord-ai-assistant v2.0.2 — Current 1min.ai Models, Safer Replies](https://github.com/gl0bal01/discord-ai-assistant/releases/tag/v2.0.2)
+
+A Discord bot using 1min api that provides AI chat functionality with multiple models including GPT-4o, Claude, Gemini...
+
+- **Tag:** v2.0.2
+- **Published:** 2026-11-02
+- **Repository:** [discord-ai-assistant](https://github.com/gl0bal01/discord-ai-assistant)
+- **Total releases in repo:** 3
+
+---
+
+### [volatility-toolkit v4.0.0 — Hardened output directory and shutdown, look-alike hosts kept, real-dump CI](https://github.com/gl0bal01/volatility-toolkit/releases/tag/v4.0.0)
+
+Automated memory forensics for Windows, Linux, and macOS — Volatility 3 toolkit
+
+- **Tag:** v4.0.0
+- **Published:** 2026-10-29
+- **Repository:** [volatility-toolkit](https://github.com/gl0bal01/volatility-toolkit)
+- **Total releases in repo:** 3
+
+---
+
+### [discord-amazon-rekognition v1.1.1](https://github.com/gl0bal01/discord-amazon-rekognition/releases/tag/v1.1.1)
+
+A powerful Discord bot that leverages AWS Rekognition.
+
+- **Tag:** v1.1.1
+- **Published:** 2026-10-25
+- **Repository:** [discord-amazon-rekognition](https://github.com/gl0bal01/discord-amazon-rekognition)
+- **Total releases in repo:** 3
+
+---
+
+### [devbox v2.0.1](https://github.com/gl0bal01/devbox/releases/tag/v2.0.1)
+
+Tailscale-first dev/pentest/AI station: Traefik + Ollama + Open WebUI on Ubuntu 24.04 + Docker. Signed weekly tarball with cosign + SBOM + SLSA.
+
+- **Tag:** v2.0.1
+- **Published:** 2026-10-25
+- **Repository:** [devbox](https://github.com/gl0bal01/devbox)
+- **Total releases in repo:** 18
+
+---
+
+### [dorkhound v1.4.0](https://github.com/gl0bal01/dorkhound/releases/tag/v1.4.0)
+
+Fast Google dork URL generator for finding missing persons and TraceLab CTF competitions
+
+- **Tag:** v1.4.0
+- **Published:** 2026-10-08
+- **Repository:** [dorkhound](https://github.com/gl0bal01/dorkhound)
+- **Total releases in repo:** 5
+
+---
+
+### [malware-analysis-claude-skills v1.3.0 — Agentic malware analysis + plugin](https://github.com/gl0bal01/malware-analysis-claude-skills/releases/tag/v1.3.0)
+
+Complete Claude skills toolkit for professional malware analysis. 5 specialized skills covering triage, dynamic analysis, detection engineering, and reporting. Works with   REMnux/FlareVM offline environments.
+
+- **Tag:** v1.3.0
+- **Published:** 2026-09-05
+- **Repository:** [malware-analysis-claude-skills](https://github.com/gl0bal01/malware-analysis-claude-skills)
+- **Total releases in repo:** 4
+
+---
+
+### [omi v0.3.0](https://github.com/gl0bal01/omi/releases/tag/v0.3.0)
+
+Single static Go CLI for the 1min.ai REST API — parallel multi-model consensus panel, Unix-pipe composition, typed model registry.
+
+- **Tag:** v0.3.0
+- **Published:** 2026-09-03
+- **Repository:** [omi](https://github.com/gl0bal01/omi)
+- **Total releases in repo:** 5
 
 ---
 
@@ -15,28 +147,6 @@ Self-hosted secrets stack: Passbolt CE + Infisical behind Caddy with DNS-01 TLS 
 
 ---
 
-### [devbox Weekly rebuild weekly-20260824](https://github.com/gl0bal01/devbox/releases/tag/weekly-20260824)
-
-Tailscale-first dev/pentest/AI station: Traefik + Ollama + Open WebUI on Ubuntu 24.04 + Docker. Signed weekly tarball with cosign + SBOM + SLSA.
-
-- **Tag:** weekly-20260824
-- **Published:** 2026-08-24
-- **Repository:** [devbox](https://github.com/gl0bal01/devbox)
-- **Total releases in repo:** 15
-
----
-
-### [pai-anywhere v0.3.0 — tailnet identity binding, Serve port safety, proxy stream cap](https://github.com/gl0bal01/pai-anywhere/releases/tag/v0.3.0)
-
-Hardened, paste-installable host for Daniel Miessler's Personal AI Infrastructure (PAI) on a Linux VPS — private Tailscale access, isolated pai account, Pulse + gateway. One PAI, reachable from any device.
-
-- **Tag:** v0.3.0
-- **Published:** 2026-08-21
-- **Repository:** [pai-anywhere](https://github.com/gl0bal01/pai-anywhere)
-- **Total releases in repo:** 7
-
----
-
 ### [ctfd-warboard v0.4.1](https://github.com/gl0bal01/ctfd-warboard/releases/tag/v0.4.1)
 
 A gentle CTFd parser designed to minimize load on CTF platforms. CLI + Discord bot for small-team collaboration, with automatic git sync to private repos.
@@ -45,17 +155,6 @@ A gentle CTFd parser designed to minimize load on CTF platforms. CLI + Discord b
 - **Published:** 2026-07-13
 - **Repository:** [ctfd-warboard](https://github.com/gl0bal01/ctfd-warboard)
 - **Total releases in repo:** 5
-
----
-
-### [chainmap v1.0.1](https://github.com/gl0bal01/chainmap/releases/tag/v1.0.1)
-
-Client-side EVM fund-flow graph explorer for OSINT investigation and blockchain education. Buildless, no backend, no telemetry.
-
-- **Tag:** v1.0.1
-- **Published:** 2026-07-13
-- **Repository:** [chainmap](https://github.com/gl0bal01/chainmap)
-- **Total releases in repo:** 2
 
 ---
 
@@ -70,67 +169,12 @@ A powerful Discord bot for Open Source Intelligence (OSINT) gathering and analys
 
 ---
 
-### [pai-hermes v0.1.5 — production-grade community pass](https://github.com/gl0bal01/pai-hermes/releases/tag/v0.1.5)
-
-Hermes Agent bridge for the PAI ecosystem — 7 agentskills + 3 zero-cost cron jobs (cost guardrail, upstream watcher, mobile digest)
-
-- **Tag:** v0.1.5
-- **Published:** 2026-07-02
-- **Repository:** [pai-hermes](https://github.com/gl0bal01/pai-hermes)
-- **Total releases in repo:** 6
-
----
-
-### [terminal-layouts v0.1.0](https://github.com/gl0bal01/terminal-layouts/releases/tag/v0.1.0)
-
-One declarative manifest → reproducible tmux & Zellij workspaces. Zero drift, enforced by parity tests. 7 batteries-included dev/security/research layouts.
-
-- **Tag:** v0.1.0
-- **Published:** 2026-06-22
-- **Repository:** [terminal-layouts](https://github.com/gl0bal01/terminal-layouts)
-- **Total releases in repo:** 1
-
----
-
-### [dorkhound v1.3.0](https://github.com/gl0bal01/dorkhound/releases/tag/v1.3.0)
-
-Fast Google dork URL generator for finding missing persons and TraceLab CTF competitions
-
-- **Tag:** v1.3.0
-- **Published:** 2026-06-20
-- **Repository:** [dorkhound](https://github.com/gl0bal01/dorkhound)
-- **Total releases in repo:** 4
-
----
-
 ### [discord-feed-watchers v1.1.1 — correct notification ordering](https://github.com/gl0bal01/discord-feed-watchers/releases/tag/v1.1.1)
 
 - **Tag:** v1.1.1
 - **Published:** 2026-06-18
 - **Repository:** [discord-feed-watchers](https://github.com/gl0bal01/discord-feed-watchers)
 - **Total releases in repo:** 2
-
----
-
-### [bookmarklets v2.2.0 — Domain TLD Scanner + Page Metadata Extractor](https://github.com/gl0bal01/bookmarklets/releases/tag/v2.2.0)
-
-JavaScript bookmarklets for OSINT, security research, and CTF — no install, no tracking, runs locally
-
-- **Tag:** v2.2.0
-- **Published:** 2026-06-09
-- **Repository:** [bookmarklets](https://github.com/gl0bal01/bookmarklets)
-- **Total releases in repo:** 5
-
----
-
-### [omi v0.2.0](https://github.com/gl0bal01/omi/releases/tag/v0.2.0)
-
-Single static Go CLI for the 1min.ai REST API — parallel multi-model consensus panel, Unix-pipe composition, typed model registry.
-
-- **Tag:** v0.2.0
-- **Published:** 2026-05-30
-- **Repository:** [omi](https://github.com/gl0bal01/omi)
-- **Total releases in repo:** 4
 
 ---
 
@@ -141,17 +185,6 @@ Complete CTF pwn/reverse-engineering Docker image — 45+ tools, 5 disassemblers
 - **Tag:** v0.1.0
 - **Published:** 2026-05-18
 - **Repository:** [pwndocker-reverse](https://github.com/gl0bal01/pwndocker-reverse)
-- **Total releases in repo:** 1
-
----
-
-### [volatility-toolkit v2.1.1 — Address code review findings](https://github.com/gl0bal01/volatility-toolkit/releases/tag/v2.1.1)
-
-Automated memory forensics for Windows, Linux, and macOS — Volatility 3 toolkit
-
-- **Tag:** v2.1.1
-- **Published:** 2026-05-18
-- **Repository:** [volatility-toolkit](https://github.com/gl0bal01/volatility-toolkit)
 - **Total releases in repo:** 1
 
 ---
@@ -167,50 +200,6 @@ Lightning-fast WordPress development environment for rapid plugin and theme prot
 
 ---
 
-### [llm-1minai v0.4.1 — maintenance release](https://github.com/gl0bal01/llm-1minai/releases/tag/v0.4.1)
-
-LLM plugin providing access to AI models through 1min.ai API with web search, mixed context, and persistent options
-
-- **Tag:** v0.4.1
-- **Published:** 2026-05-07
-- **Repository:** [llm-1minai](https://github.com/gl0bal01/llm-1minai)
-- **Total releases in repo:** 3
-
----
-
-### [discord-amazon-rekognition v1.1.0](https://github.com/gl0bal01/discord-amazon-rekognition/releases/tag/v1.1.0)
-
-A powerful Discord bot that leverages AWS Rekognition.
-
-- **Tag:** v1.1.0
-- **Published:** 2026-04-28
-- **Repository:** [discord-amazon-rekognition](https://github.com/gl0bal01/discord-amazon-rekognition)
-- **Total releases in repo:** 2
-
----
-
-### [intel-codex Intel Codex - v2.0.0](https://github.com/gl0bal01/intel-codex/releases/tag/v2.0.0)
-
-Open-source field manual for OSINT, DFIR and cybersecurity investigations. Operational SOPs, browsable online or clonable as an Obsidian vault.
-
-- **Tag:** v2.0.0
-- **Published:** 2026-04-27
-- **Repository:** [intel-codex](https://github.com/gl0bal01/intel-codex)
-- **Total releases in repo:** 2
-
----
-
-### [malware-analysis-claude-skills v1.2.0 — Production-Readiness Pass](https://github.com/gl0bal01/malware-analysis-claude-skills/releases/tag/v1.2.0)
-
-Complete Claude skills toolkit for professional malware analysis. 5 specialized skills covering triage, dynamic analysis, detection engineering, and reporting. Works with   REMnux/FlareVM offline environments.
-
-- **Tag:** v1.2.0
-- **Published:** 2026-04-12
-- **Repository:** [malware-analysis-claude-skills](https://github.com/gl0bal01/malware-analysis-claude-skills)
-- **Total releases in repo:** 3
-
----
-
 ### [contract-agents v3.0.0 — Quality over count](https://github.com/gl0bal01/contract-agents/releases/tag/v3.0.0)
 
 Governance system for 52 specialized agents under a single contract: aligned, consistent, human-guided. You set the direction. They do the work. That’s the deal.
@@ -219,17 +208,6 @@ Governance system for 52 specialized agents under a single contract: aligned, co
 - **Published:** 2026-04-11
 - **Repository:** [contract-agents](https://github.com/gl0bal01/contract-agents)
 - **Total releases in repo:** 5
-
----
-
-### [discord-ai-assistant v1.1.0 — Security Hardening & Dependency Updates](https://github.com/gl0bal01/discord-ai-assistant/releases/tag/v1.1.0)
-
-A Discord bot using 1min api that provides AI chat functionality with multiple models including GPT-4o, Claude, Gemini...
-
-- **Tag:** v1.1.0
-- **Published:** 2026-03-20
-- **Repository:** [discord-ai-assistant](https://github.com/gl0bal01/discord-ai-assistant)
-- **Total releases in repo:** 2
 
 ---
 

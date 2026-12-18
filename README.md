@@ -1,197 +1,169 @@
+<div align="center">
+
 # gl0bal01
 
-**OSINT & security builder creating investigation tools, CTF platforms, AI agents, and practical cyber workflows.**
+**Independent security researcher & OSINT investigator**
 
-I build tools, playbooks, bots, and platforms that help people investigate, learn, automate, and solve puzzles.
+I build open-source tools for digital investigators, turn field experience into practical guides, and test where AI helps in security research.
 
-[Main Links](https://gl0bal01.com/links)
+[Website](https://gl0bal01.com) · [Writing](https://gl0bal01.com/blog/) · [Projects](https://gl0bal01.com/links) · [Email](mailto:gl0bal01@proton.me)
 
-![Streak](https://streak-stats.demolab.com/?user=gl0bal01&theme=dark)
+</div>
 
----
+## Featured work
 
-## Start Here
+### CaseBandit
 
-- **CaseBandit** — OSINT investigation note-taking app: [casebandit.com](https://casebandit.com)
-- **YouArePlayer** — OSINT & cyber challenge platform: [youareplayer.com](https://youareplayer.com)
-- **LeCodex** — investigation and security SOPs: [lecodex.xyz](https://lecodex.xyz) · [repo](https://github.com/gl0bal01/intel-codex)
-- **Knowledge base** — cyber, reverse engineering, OSINT, and cheatsheets: [gl0bal01.com](https://gl0bal01.com)
-- **Curated links** — OSINT resources and tools: [start.me/u/gl0bal01](https://start.me/u/gl0bal01)
+[![CaseBandit investigation workspace](./assets/casebandit.jpg)](https://casebandit.com)
 
----
+**Keep investigation notes and evidence on your device.** Map relationships between entities, grade sources with the Admiralty system, and export a signed chain of custody.
 
-## Featured Project: [CaseBandit.com](https://casebandit.com)
+[Explore CaseBandit](https://casebandit.com) · [Launch the app](https://app.casebandit.com)
 
-[![CaseBandit screenshot](./assets/casebandit.jpg)](https://casebandit.com)
+### Intel Codex
 
-**Local-first OSINT investigation notes. Forensic by design.**
+[![Intel Codex field manual](https://raw.githubusercontent.com/gl0bal01/intel-codex/main/assets/hero.jpg)](https://gl0bal01.com/intel-codex)
 
-Auto entity extraction · typed relationships · Admiralty source grading · append-only audit ledger · signed export with chain of custody.
+**A field manual for digital investigators.** Follow step-by-step procedures for verifying sources, tracing funds, analyzing malware, and documenting findings.
 
-[casebandit.com](https://casebandit.com) · [App](https://app.casebandit.com)
+[Read Intel Codex](https://gl0bal01.com/intel-codex) · [View the source](https://github.com/gl0bal01/intel-codex)
 
----
+### chainmap
 
-## Featured Project: [LeCodex.xyz](https://lecodex.xyz)
+[![chainmap graph of transfers between blockchain addresses](https://raw.githubusercontent.com/gl0bal01/chainmap/main/docs/img/graph.png)](https://chainmap.gl0bal01.com/)
 
-[![LeCodex screenshot](./assets/lecodex.jpg)](https://lecodex.xyz)
+**Follow funds across wallets.** Paste an address to graph transfers, inspect contract calls, and spot circular flows. The graph runs in your browser.
 
-**The operational manual for digital investigators.**
+[Open chainmap](https://chainmap.gl0bal01.com/) · [View the source](https://github.com/gl0bal01/chainmap)
 
-Standard operating procedures you can actually run: OSINT platforms, blockchain and mixer tracing, darkweb, malware, pentesting, reporting and escalation.
+### Bookmarklets
 
-[Read the codex](https://lecodex.xyz) · [Repo](https://github.com/gl0bal01/intel-codex)
+**Run quick OSINT checks from your bookmarks bar.** Extract page metadata, inspect image EXIF data, or collect email addresses without installing an extension.
 
----
+[Browse the bookmarklets](https://github.com/gl0bal01/bookmarklets)
 
-## Featured Project: [YouArePlayer.com](https://youareplayer.com)
+### YouArePlayer
 
-[![YouArePlayer screenshot](./assets/youareplayer.jpg)](https://youareplayer.com)
+[![YouArePlayer challenge platform](./assets/youareplayer.jpg)](https://youareplayer.com)
 
-**Crack the code. Think outside the box.**
+**Play or host CTF and OSINT challenges.** Create challenges for your community, track scores, and run events on Discord.
 
-CTF and OSINT challenge platform for players, creators and Discord communities: hosted challenges, Discord bot, score tracking.
+[Play now](https://youareplayer.com) · [About the platform](https://about.youareplayer.com) · [Join Discord](https://discord.gg/T5tc9Rq8DV)
 
-[Play now](https://youareplayer.com) · [About](https://about.youareplayer.com) · [Join Discord](https://discord.gg/T5tc9Rq8DV)
+## Selected research & achievements
 
----
+- [AI agents in live CTFs](https://gl0bal01.com/blog/what-ai-solves-in-ctfs) — Agents solved **93 of 113 challenges** in a week. A human reviewed and submitted every flag.
+- **2nd of 370** at Bpifrance Hackosint and **8th of 170** at Medileak 2025.
 
+[Competition results and training →](Achievements.md)
 
-## Main Work
+## Open-source toolbox
 
-> 🔒 marks a private repository. Those links are my own shortcuts and will 404 for you.
-
-### Investigation, OSINT & Intelligence Workflows
-
-* [Intel Codex](https://github.com/gl0bal01/intel-codex) — operational SOPs for digital investigators, security analysts, and OSINT practitioners. Read it at [lecodex.xyz](https://lecodex.xyz).
-* [DorkHound](https://github.com/gl0bal01/dorkhound) — fast Google dork URL generator for missing persons, Trace Labs, and OSINT investigations.
-* [Bookmarklets](https://github.com/gl0bal01/bookmarklets) — curated bookmarklets and shortcuts for OSINT and investigations.
-* [Discord OSINT Assistant](https://github.com/gl0bal01/discord-osint-assistant) — multi-tool Discord bot for OSINT gathering and analysis.
-* [Discord AWS Rekognition](https://github.com/gl0bal01/discord-amazon-rekognition) — Discord bot using AWS Rekognition for image analysis workflows.
-* [chainmap](https://github.com/gl0bal01/chainmap) — fully client-side blockchain fund-flow graph explorer.
-
-### Security, Forensics & CTF Tooling
-
-* [Malware Analysis Claude Skills](https://github.com/gl0bal01/malware-analysis-claude-skills) — malware analysis workflow package from triage to detection rules.
-* [pwndocker-reverse](https://github.com/gl0bal01/pwndocker-reverse) — CTF pwn and reverse-engineering Docker image, ready to use.
-* [Volatility Toolkit](https://github.com/gl0bal01/volatility-toolkit) — automated Volatility 3 toolkit for Windows, Linux, and macOS memory forensics.
-* [ctfd-warboard](https://github.com/gl0bal01/ctfd-warboard) — rate-limited CTFd parser with CLI + Discord bot for small-team CTF collaboration; every action auto-syncs to a shared private git repo.
-* [Scripts](https://github.com/gl0bal01/scripts) — practical scripts for steganography, Ghidra workflows, wordlists, CIDR tools, and investigation tasks.
-
-### AI, Agents & Automation
-
-* [Contract Agents](https://github.com/gl0bal01/contract-agents) — AI agent configurations governed by a shared contract to reduce drift and improve consistency.
-* [omi](https://github.com/gl0bal01/omi) — static Go CLI for the 1min.ai REST API, with multi-model consensus and Unix-pipe composition.
-* [llm-1minai](https://github.com/gl0bal01/llm-1minai) — LLM plugin for 1min.ai with access to 66+ models, web search, mixed context, and persistent options.
-* [PAI Hermes](https://github.com/gl0bal01/pai-hermes) — Hermes agent bridge for the PAI ecosystem.
-* [PAI Anywhere](https://github.com/gl0bal01/pai-anywhere) — portable PAI setup for shared memory and context across devices.
-
-### Platforms, Bots & Community Tools
-
-* [Discord Judge Bot](https://github.com/gl0bal01/discord-judge-bot) — challenge management, rewards, progress tracking, and automated reward distribution.
-* [Discord AI Assistant](https://github.com/gl0bal01/discord-ai-assistant) — AI chat functionality with memory through 1min.ai.
-* [Discord Watchlists](https://github.com/gl0bal01/discord-feed-watchers) — ransomware, CVE, FBI, and Europol alerts inside Discord.
-* 🔒 [Decorated](https://github.com/gl0bal01/decorated-issuer) — verifiable-credential badge issuer and holder wallet for [decorated.pro](https://decorated.pro). VC-JWT (RS256), magic-link claim, StatusList 2021 revocation, public JWKS verification.
-* 🔒 [YAP Platform](https://about.youareplayer.com) — unified CTF challenge platform with Discord bot and web interface.
-* 🔒 Character Hub — private multi-tenant Discord AI persona platform with structured Souls, routing, and durable memory.
-
-### Developer & Infrastructure Tools
-
-* [DevBox](https://github.com/gl0bal01/devbox) — Tailscale-first dev, pentest, and AI station with Traefik, Ollama, Open WebUI, Docker, cosign, SBOM, and SLSA.
-* [Terminal Layouts](https://github.com/gl0bal01/terminal-layouts) — single declarative manifest that generates both tmux (tmuxp YAML) and Zellij (KDL) workspaces from one source of truth, with parity enforced in CI.
-* [Self-Hosted Secrets Stack](https://github.com/gl0bal01/selfhosted-secrets-stack) — reproducible zero-exposure vault deployment: Passbolt (humans) + Infisical (machines) behind Tailscale.
-* [Black Box Architecture](https://github.com/gl0bal01/black-box-architecture) — turn codebases into modular, maintainable black boxes.
-* [WP Quick Dev](https://github.com/gl0bal01/wp-quick-dev) — WordPress plugin/theme development setup in under 60 seconds.
-
----
-
-## Experimental / Lab Projects 🔒
-
-These are projects where I test ideas around automation, content systems, intelligence workflows, agents, and publishing pipelines.
+- [DorkHound](https://github.com/gl0bal01/dorkhound) — build targeted searches for missing-person investigations.
+- [Volatility Toolkit](https://github.com/gl0bal01/volatility-toolkit) — automate memory analysis on Windows, Linux, and macOS with Volatility 3.
+- [pwndocker-reverse](https://github.com/gl0bal01/pwndocker-reverse) — start a Docker environment for CTFs and reverse engineering.
 
 <details>
-<summary>Open lab projects</summary>
+<summary><strong>More public projects</strong></summary>
 
-### Intelligence, Media & Automation
+### Investigation and security
 
-* 🔒 [Oracle](https://github.com/gl0bal01/brand-search) — French brand intelligence platform for INPI trademark search, brand directories, and sponsored media detection.
-* 🔒 [Scout](https://github.com/gl0bal01/scout-contracts) — merit-based content curation using LLM-scored RSS digests.
-* 🔒 [X-Bot](https://github.com/gl0bal01/x-bot) — autonomous X profile manager.
-* 🔒 [Legend Engine](https://github.com/gl0bal01/legend-engine) — full-auto social presence system.
+- [Discord OSINT Assistant](https://github.com/gl0bal01/discord-osint-assistant) — run OSINT searches from Discord.
+- [ctfd-warboard](https://github.com/gl0bal01/ctfd-warboard) — coordinate a small CTF team from the terminal or Discord.
+- [Discord AWS Rekognition](https://github.com/gl0bal01/discord-amazon-rekognition) — image-analysis workflows through AWS Rekognition.
+- [Malware Analysis Claude Skills](https://github.com/gl0bal01/malware-analysis-claude-skills) — malware workflows from triage to detection rules.
+- [Scripts](https://github.com/gl0bal01/scripts) — utilities for steganography, Ghidra, wordlists, CIDR, and investigations.
 
-### Content Pipelines
+### AI and community tools
 
-* 🔒 [Pocketflow Content Generator](https://github.com/gl0bal01/pocketflow-content-generator) — 7-agent pipeline: Idea, Research, Writer, Image, SEO, Quality, and Publisher.
-* 🔒 [Pocketflow Repurpose Machine](https://github.com/gl0bal01/pocketflow-repurpose-machine) — turns existing content into platform-optimized outputs.
-* 🔒 [Pocketflow Thumbnail Forge](https://github.com/gl0bal01/thumbnail-forge) — click-optimized thumbnails for social platforms.
-* 🔒 [Pocketflow Internal Link](https://github.com/gl0bal01/pocketflow-internal-link) — AI-powered internal linking suggestions for large editorial sites.
+- [Contract Agents](https://github.com/gl0bal01/contract-agents) — keep instructions consistent across coding agents.
+- [omi](https://github.com/gl0bal01/omi) — compare model responses in Unix pipelines with 1min.ai.
+- [llm-1minai](https://github.com/gl0bal01/llm-1minai) — LLM plugin with multi-model, search, and mixed-context support.
+- [Discord Judge Bot](https://github.com/gl0bal01/discord-judge-bot) — challenge, reward, and progress management.
+- [Discord AI Assistant](https://github.com/gl0bal01/discord-ai-assistant) — conversational AI with persistent memory.
+- [Discord Watchlists](https://github.com/gl0bal01/discord-feed-watchers) — ransomware, CVE, FBI, and Europol alerts.
 
-### Docusaurus
+### Publishing and development
 
-* [docusaurus-plugin-obsidian-vault](https://github.com/gl0bal01/docusaurus-plugin-obsidian-vault) — integrate an Obsidian vault with Docusaurus.
-* [docusaurus-plugin-multi-rss](https://github.com/gl0bal01/docusaurus-plugin-multi-rss) — aggregate multiple RSS feeds into a Docusaurus site.
-
-### Other
-
-* 🔒 [Cygnus Trading Framework](https://github.com/gl0bal01/cygnus) — multi-strategy trading framework for Interactive Brokers.
-* 🔒 [Zero-Trust Lifestyle](https://github.com/gl0bal01/zero-trust-lifestyle) — Bash scripts for paranoid developer workflows.
-* 🔒 [Spectrum Gene Explorer](https://github.com/gl0bal01/spectrum-gene-explorer) — non-diagnostic gene–phenotype literature navigator for autism, built on HPO + SFARI data with ranked candidate genes and source citations.
+- [DevBox](https://github.com/gl0bal01/devbox) — set up a development and security workstation behind Tailscale.
+- [Terminal Layouts](https://github.com/gl0bal01/terminal-layouts) — define tmux and Zellij workspaces in one file.
+- [Self-Hosted Secrets Stack](https://github.com/gl0bal01/selfhosted-secrets-stack) — deploy Passbolt and Infisical behind Tailscale.
+- [Black Box Architecture](https://github.com/gl0bal01/black-box-architecture) — patterns for modular, maintainable codebases.
+- [WP Quick Dev](https://github.com/gl0bal01/wp-quick-dev) — rapid WordPress plugin and theme development setup.
+- [Obsidian Vault for Docusaurus](https://github.com/gl0bal01/docusaurus-plugin-obsidian-vault) — publish an Obsidian vault with Docusaurus.
+- [Multi-RSS for Docusaurus](https://github.com/gl0bal01/docusaurus-plugin-multi-rss) — aggregate multiple feeds into a Docusaurus site.
 
 </details>
 
----
-
 <!-- blog-post start -->
-## Latest Blog Posts
+## Latest writing
 
-- **[chainmap: Turn On-Chain Transactions Into a Fund-Flow Graph](https://gl0bal01.com/blog/chainmap)** - chainmap turns a wallet address into an interactive fund-flow graph, entirely in your browser. Follow the money on-chain without living in twenty Etherscan tabs. Live at chainmap.gl0bal01.com....
-- **[Free Encrypted Postgres Backups to Cloudflare R2](https://gl0bal01.com/blog/free-postgres-backup-r2-cloudflare)** - Set up automated, encrypted, off-site daily PostgreSQL backups to Cloudflare R2 within the free tier using a sidecar container, rclone, and client-side encryption....
-- **[Intel Codex v2.0: 41 SOPs, Cloud Forensics, and Blockchain Tracing](https://gl0bal01.com/blog/intel-codex-v2)** - Intel Codex v2.0 expands to 41 SOPs with 11 new procedures covering cloud forensics, SaaS log analysis, blockchain tracing, mixer attribution, and container/Kubernetes pentesting....
-- **[pwndocker-reverse: One Docker Image for CTF Pwn and Reverse Engineering](https://gl0bal01.com/blog/pwndocker-reverse)** - A single Dockerfile with 45+ pwn and reverse-engineering tools — 7 disassemblers, 3 GDB plugins with instant switching, AFL++, frida, and a pre-populated command history. Rebuilt weekly and signed wit...
-- **[Volatility Toolkit v2: Automated Memory Forensics for Windows, Linux, and macOS](https://gl0bal01.com/blog/volatility-toolkit)** - Automated Volatility 3 wrapper for Windows, Linux, and macOS memory dumps. Auto-detects OS, runs 30/21/20 plugins in parallel, extracts IOCs, generates structured reports with chain-of-custody checksu...
+- [What Can AI Actually Solve in a CTF? Early Numbers From 113 Challenges](https://gl0bal01.com/blog/what-ai-solves-in-ctfs)
+- [YouArePlayer: A Free CTF Arcade Where the Chatbot Stays Closed](https://gl0bal01.com/blog/youareplayer)
+- [chainmap: Turn On-Chain Transactions Into a Fund-Flow Graph](https://gl0bal01.com/blog/chainmap)
+- [Free Encrypted Postgres Backups to Cloudflare R2](https://gl0bal01.com/blog/free-postgres-backup-r2-cloudflare)
+- [Intel Codex v2.0: 41 SOPs, Cloud Forensics, and Blockchain Tracing](https://gl0bal01.com/blog/intel-codex-v2)
 
-[**View More →**](https://gl0bal01.com/blog/)
+[All articles →](https://gl0bal01.com/blog/)
 <!-- blog-post end -->
 
-
----
+<details>
+<summary><strong>Latest releases</strong></summary>
 
 <!-- releases start -->
-## Latest Releases
+- [bookmarklets v2.3.0](https://github.com/gl0bal01/bookmarklets/releases/tag/v2.3.0) — 2026-12-18
+- [chainmap v1.7.0](https://github.com/gl0bal01/chainmap/releases/tag/v1.7.0) — 2026-11-17
+- [terminal-layouts v0.2.0](https://github.com/gl0bal01/terminal-layouts/releases/tag/v0.2.0) — 2026-11-10
+- [intel-codex v2.1.0](https://github.com/gl0bal01/intel-codex/releases/tag/v2.1.0) — 2026-11-08
+- [llm-1minai v0.5.0](https://github.com/gl0bal01/llm-1minai/releases/tag/v0.5.0) — 2026-11-02
 
-- [selfhosted-secrets-stack v1.0.0](https://github.com/gl0bal01/selfhosted-secrets-stack/releases/tag/v1.0.0) - 2026-08-24
-- [devbox Weekly rebuild weekly-20260824](https://github.com/gl0bal01/devbox/releases/tag/weekly-20260824) - 2026-08-24
-- [pai-anywhere v0.3.0 — tailnet identity binding, Serve port safety, proxy stream cap](https://github.com/gl0bal01/pai-anywhere/releases/tag/v0.3.0) - 2026-08-21
-- [ctfd-warboard v0.4.1](https://github.com/gl0bal01/ctfd-warboard/releases/tag/v0.4.1) - 2026-07-13
-- [chainmap v1.0.1](https://github.com/gl0bal01/chainmap/releases/tag/v1.0.1) - 2026-07-13
-
-*Showing 5 of 26 releases* • [View More →](RELEASES.md)
+[Latest releases from all 24 projects →](RELEASES.md)
 <!-- releases end -->
 
+</details>
 
----
+<details>
+<summary><strong>GitHub activity and badges</strong></summary>
 
-## Working Principles
-
-* Build practical tools, not only ideas.
-* Make investigation workflows easier to repeat.
-* Prefer clear SOPs, reproducible methods, and useful defaults.
-* Share knowledge when it can help others learn or build.
-* Keep experimenting.
-
-> Build useful tools. Document the process. Share the knowledge.
-
----
-
-## Achievements
-
-Some fun GitHub badges and milestones live here: [Achievements →](Achievements.md)
+![GitHub contribution streak](https://streak-stats.demolab.com/?user=gl0bal01&theme=dark&hide_border=true)
 
 <!-- my-badges start -->
 <a href="my-badges/public-keys-5.md"><img src="https://my-badges.github.io/my-badges/public-keys-5.png" alt="I have five or more public keys" title="I have five or more public keys" width="64"></a>
 <a href="my-badges/this-is-fine.md"><img src="https://my-badges.github.io/my-badges/this-is-fine.png" alt="I merged a PR with failing checks" title="I merged a PR with failing checks" width="64"></a>
+<a href="my-badges/a-commit.md"><img src="https://my-badges.github.io/my-badges/a-commit.png" alt="One of my commit sha starts with &quot;a&quot;." title="One of my commit sha starts with &quot;a&quot;." width="64"></a>
+<a href="my-badges/ab-commit.md"><img src="https://my-badges.github.io/my-badges/ab-commit.png" alt="One of my commit sha starts with &quot;ab&quot;." title="One of my commit sha starts with &quot;ab&quot;." width="64"></a>
+<a href="my-badges/abc-commit.md"><img src="https://my-badges.github.io/my-badges/abc-commit.png" alt="One of my commit sha starts with &quot;abc&quot;." title="One of my commit sha starts with &quot;abc&quot;." width="64"></a>
+<a href="my-badges/alien-day.md"><img src="https://my-badges.github.io/my-badges/alien-day.png" alt="I committed on the day when the crew of the USCSS Nostromo made their fateful landing and discovered the Xenomorph on LV-426!" title="I committed on the day when the crew of the USCSS Nostromo made their fateful landing and discovered the Xenomorph on LV-426!" width="64"></a>
+<a href="my-badges/cafe-commit.md"><img src="https://my-badges.github.io/my-badges/cafe-commit.png" alt="I pushed a commit with &quot;cafe&quot; 3 times." title="I pushed a commit with &quot;cafe&quot; 3 times." width="64"></a>
+<a href="my-badges/chore-commit.md"><img src="https://my-badges.github.io/my-badges/chore-commit.png" alt="I did a little housekeeping! 🧹" title="I did a little housekeeping! 🧹" width="64"></a>
+<a href="my-badges/cosmetic-commit.md"><img src="https://my-badges.github.io/my-badges/cosmetic-commit.png" alt="I made cosmetic commit." title="I made cosmetic commit." width="64"></a>
+<a href="my-badges/delorean.md"><img src="https://my-badges.github.io/my-badges/delorean.png" alt="I committed on the day Doctor Emmett Brown invented the flux capacitor!" title="I committed on the day Doctor Emmett Brown invented the flux capacitor!" width="64"></a>
+<a href="my-badges/emoji-only-commit.md"><img src="https://my-badges.github.io/my-badges/emoji-only-commit.png" alt="I used only emojis in my commit message." title="I used only emojis in my commit message." width="64"></a>
+<a href="my-badges/epic-commit.md"><img src="https://my-badges.github.io/my-badges/epic-commit.png" alt="I made an epic commit with a message over 500 chars." title="I made an epic commit with a message over 500 chars." width="64"></a>
+<a href="my-badges/favorite-word.md"><img src="https://my-badges.github.io/my-badges/favorite-word.png" alt="My favorite word is &quot;add&quot;." title="My favorite word is &quot;add&quot;." width="64"></a>
+<a href="my-badges/fix-4.md"><img src="https://my-badges.github.io/my-badges/fix-4.png" alt="I did 4 sequential fixes." title="I did 4 sequential fixes." width="64"></a>
+<a href="my-badges/fix-2.md"><img src="https://my-badges.github.io/my-badges/fix-2.png" alt="I did 2 sequential fixes." title="I did 2 sequential fixes." width="64"></a>
+<a href="my-badges/fix-3.md"><img src="https://my-badges.github.io/my-badges/fix-3.png" alt="I did 3 sequential fixes." title="I did 3 sequential fixes." width="64"></a>
+<a href="my-badges/fix-5.md"><img src="https://my-badges.github.io/my-badges/fix-5.png" alt="I did 5 sequential fixes." title="I did 5 sequential fixes." width="64"></a>
+<a href="my-badges/friday-13.md"><img src="https://my-badges.github.io/my-badges/friday-13.png" alt="I committed on Friday the 13th, One… By One…" title="I committed on Friday the 13th, One… By One…" width="64"></a>
+<a href="my-badges/mass-delete-commit.md"><img src="https://my-badges.github.io/my-badges/mass-delete-commit.png" alt="When I delete code, I delete a lot." title="When I delete code, I delete a lot." width="64"></a>
+<a href="my-badges/may-the-4th.md"><img src="https://my-badges.github.io/my-badges/may-the-4th.png" alt="May the 4th be with you!" title="May the 4th be with you!" width="64"></a>
+<a href="my-badges/pi-day.md"><img src="https://my-badges.github.io/my-badges/pi-day.png" alt="Happy March 14th! I committed on a Pi Day!" title="Happy March 14th! I committed on a Pi Day!" width="64"></a>
+<a href="my-badges/programmers-day.md"><img src="https://my-badges.github.io/my-badges/programmers-day.png" alt="Happy Programmers Day! I committed on a 256 Day of Year!" title="Happy Programmers Day! I committed on a 256 Day of Year!" width="64"></a>
+<a href="my-badges/science-fiction-day.md"><img src="https://my-badges.github.io/my-badges/science-fiction-day.png" alt="I committed on Isaac Asimov&apos;s birthday / National Science Fiction Day!" title="I committed on Isaac Asimov&apos;s birthday / National Science Fiction Day!" width="64"></a>
+<a href="my-badges/st-patricks-day.md"><img src="https://my-badges.github.io/my-badges/st-patricks-day.png" alt="I committed on St. Patrick&apos;s Day!" title="I committed on St. Patrick&apos;s Day!" width="64"></a>
+<a href="my-badges/self-star.md"><img src="https://my-badges.github.io/my-badges/self-star.png" alt="I&apos;ve starred 1 my own repositories." title="I&apos;ve starred 1 my own repositories." width="64"></a>
+<a href="my-badges/stars-100.md"><img src="https://my-badges.github.io/my-badges/stars-100.png" alt="I collected 100 stars." title="I collected 100 stars." width="64"></a>
+<a href="my-badges/sleepy-coder.md"><img src="https://my-badges.github.io/my-badges/sleepy-coder.png" alt="I am a sleepy coder." title="I am a sleepy coder." width="64"></a>
+<a href="my-badges/morning-commits.md"><img src="https://my-badges.github.io/my-badges/morning-commits.png" alt="I commit in the morning." title="I commit in the morning." width="64"></a>
+<a href="my-badges/evening-commits.md"><img src="https://my-badges.github.io/my-badges/evening-commits.png" alt="I commit in the evening." title="I commit in the evening." width="64"></a>
+<a href="my-badges/midnight-commits.md"><img src="https://my-badges.github.io/my-badges/midnight-commits.png" alt="I commit at midnight." title="I commit at midnight." width="64"></a>
+<a href="my-badges/fix-6+.md"><img src="https://my-badges.github.io/my-badges/fix-6+.png" alt="I did 7 sequential fixes." title="I did 7 sequential fixes." width="64"></a>
+<a href="my-badges/spooky-commit.md"><img src="https://my-badges.github.io/my-badges/spooky-commit.png" alt="I committed on the Halloween! Boo!" title="I committed on the Halloween! Boo!" width="64"></a>
 <!-- my-badges end -->
 
-## Contact
+</details>
 
-For collaboration, challenge creation, or OSINT/security projects: **gl0bal01@proton.me**
+## Connect
+
+Working on an investigation tool, a CTF, or a research project? [Get in touch](mailto:gl0bal01@proton.me).
