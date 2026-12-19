@@ -4,37 +4,20 @@
 
 Commits:
 
-- <a href="https://github.com/gl0bal01/devbox/commit/051a74101ff2ec5a680ccc2f52bebfa2e3286776">051a741</a>: fix: working backup and restore, real security checks, helper fixes
+- <a href="https://github.com/gl0bal01/selfhosted-secrets-stack/commit/4de9cd9e26857d8a98948cb8af8cd8b01a49f62d">4de9cd9</a>: fix(images): bump stale pins and patch DB images at build time
 
-- backup.sh finds volumes by compose label (it skipped every volume),
-  pauses users for consistency, streams encryption, keeps N archives
-- new restore.sh: validates before stopping, keeps host configuration
-- security-check.sh checks wildcard publishes, UFW, effective sshd,
-  container hardening and digest pins
-- rotate-ollama-auth.sh no longer writes a $$-escaped hash
-- helpers resolve DEVBOX_HOME from their location (sudo sets HOME=/root)
-- htb-vpn, exegol, diagnose and laptop helper fixes; drop harden-* modules
-- <a href="https://github.com/gl0bal01/devbox/commit/fd15fc28878f467a97e4ff4e90a6d964e9b3507c">fd15fc2</a>: fix: native COMPOSE_FILE chain, fail-closed binds, Traefik file access
+Caddy 2.11.4 -> 2.11.9 (Go module overrides raised to clear its binary's CVEs), MariaDB 11.8.8 -> 11.8.10, PostgreSQL 16.14 -> 16.16, Redis 8.8.0 -> 8.12.2. Even the latest upstream tags still lag distro fixes (busybox, shadow-utils), so the three DB images now follow the documented gate policy: digest-pinned FROM plus an apt/apk upgrade, MariaDB's own packages held.
 
-- each service .env sets COMPOSE_FILE so the digest lock always applies
-  (it was ignored in the default HTTP mode)
-- TAILSCALE_IP and WEBUI_SECRET_KEY fail closed instead of binding 0.0.0.0
-- Traefik reads 0640 auth middlewares via group_add (cap_drop ALL made
-  them unreadable); ACME state in a named volume Traefik owns
-- logs to stdout with daemon-level rotation; drop rate limit and the
-  isolating-nothing ollama-net; optional NVIDIA GPU overlay
-- bump Ollama 0.40.10 and Open WebUI 0.12; locks keep tag@digest
-- <a href="https://github.com/gl0bal01/devbox/commit/80a1535543f1c62f42bf8a018ad00e95da41a311">80a1535</a>: fix: rebuild setup.sh around preflight, signed vendor repos and safe SSH lockdown
+Also corrects the README's stale Infisical version.
+- <a href="https://github.com/gl0bal01/selfhosted-secrets-stack/commit/3c6ff1defe973b809abf43f012c03b46ec0817cb">3c6ff1d</a>: fix(passbolt): hold passbolt-ce-server during the build-time apt upgrade
 
-- read-only preflight collects every error before the first host change
-- Tailscale and mise from vendor apt repos, signing keys pinned by
-  fingerprint (scripts/lib/pins.sh); dev tools via mise with verified
-  backends; replaces a download manifest whose SHAs were placeholders
-- SSH lockdown last: 00- drop-in checked with sshd -t / sshd -T,
-  socket-activation-aware restart, sshd must listen before UFW changes,
-  full rollback (including the legacy drop-in); port kept on upgrades
-- credentials persisted once, derived files re-rendered every run
-- shared library and contract v3 for setup and installed helpers
+Once a newer CE was published, the upgrade tried to move Passbolt off the pinned version and its postinst failed in the build (policy-rc.d denies the restart), so image-scan could not build the image at all.
+- <a href="https://github.com/gl0bal01/selfhosted-secrets-stack/commit/674daf42ce31043613295676f2b35bc53bd2ea8d">674daf4</a>: fix: restore validator accepts backup.sh's root ./ tar member
+
+backup.sh packs with `tar -C stage .`, which always includes a root "./"
+directory member; the archive validator added in the restore-hardening
+merge rejected it, breaking every legitimate backup. Allow exactly that
+root directory entry, nothing similar.
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>
